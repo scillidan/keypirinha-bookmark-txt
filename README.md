@@ -4,7 +4,7 @@
 
 # keypirinha-bookmark-txt
 
-> This repository is archived and kept for historical reference only.
+> This repository is archived and kept for historical reference only.  
 > I'm currently using [fzf-txt.sh](https://github.com/scillidan/scripts/blob/main/fzf-txt.sh) instead.
 
 Search bookmarks stored in plain text files. Compatible with [qutebrowser](https://www.qutebrowser.org/)'s bookmark format, extended with optional `- tag1,tag2` tags and `\-` escaping (see `data/example.bkm`).
